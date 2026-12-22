@@ -70,6 +70,7 @@
 | [0013-roman-to-integer](https://github.com/akash0451/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/akash0451/DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/akash0451/DSA/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/akash0451/DSA/tree/master/0067-add-binary) |
 | [0509-fibonacci-number](https://github.com/akash0451/DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/akash0451/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/akash0451/DSA/tree/master/0877-stone-game) |
@@ -134,6 +135,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/akash0451/DSA/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/akash0451/DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/akash0451/DSA/tree/master/0136-single-number) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/akash0451/DSA/tree/master/0201-bitwise-and-of-numbers-range) |
@@ -143,6 +145,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/akash0451/DSA/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/akash0451/DSA/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/akash0451/DSA/tree/master/0735-asteroid-collision) |
 | [2073-time-needed-to-buy-tickets](https://github.com/akash0451/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2169-count-operations-to-obtain-zero](https://github.com/akash0451/DSA/tree/master/2169-count-operations-to-obtain-zero) |
@@ -186,6 +189,7 @@
 | [0022-generate-parentheses](https://github.com/akash0451/DSA/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akash0451/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/akash0451/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0067-add-binary](https://github.com/akash0451/DSA/tree/master/0067-add-binary) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/akash0451/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0686-repeated-string-match](https://github.com/akash0451/DSA/tree/master/0686-repeated-string-match) |
 | [0917-reverse-only-letters](https://github.com/akash0451/DSA/tree/master/0917-reverse-only-letters) |
